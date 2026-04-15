@@ -1,0 +1,2 @@
+wget -O kiro-cli.zip "https://fspiess.s3.us-east-1.amazonaws.com/kirocli-x86_64-linux-musl/kirocli-x86_64-linux-musl.zip?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIASK4LSUPNL6LU73SA%2F20260415%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260415T103830Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=6cbf7890d40b8f2dfd5ef44a95fe8652ace34d7a5b6deb5f62959a4a3fa8a4e7"
+unzip kiro-cli.zip
